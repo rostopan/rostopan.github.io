@@ -1,0 +1,39 @@
+body {
+	font-family: Tahoma;
+	background-image: url("./bg.png");
+}
+
+.tooltip {
+	font-style: italic;
+	text-decoration-line: underline;
+	text-decoration-style: dotted;
+}
+
+.sidenav {
+	width: 130px;
+	position: fixed;
+	z-index: 1;
+	top: 20px;
+	left: 10px;
+	background-color: rgba(238, 238, 238, 0.5);
+	border: 1px solid black;
+	overflow-x: hidden;
+	padding: 8px 0;
+} 
+
+.sidenav p {
+	padding: 6px 8px 6px 16px;
+	text-decoration: none;
+	display: block;
+}
+
+.sidenav a {
+	padding: 6px 8px 6px 16px;
+	text-decoration: none;
+	display: block;
+}
+
+.main {
+	margin-left: 140px;
+	padding: 0px 10px;
+} /* thx w3schools */
